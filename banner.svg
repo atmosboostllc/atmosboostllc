@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="core" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB03A"/>
+      <stop offset="55%" stop-color="#FF7A1A"/>
+      <stop offset="100%" stop-color="#E85D00"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" fill="#0B0D10"/>
+
+  <!-- Mark: dark hexagon plate with an orange core -->
+  <polygon points="258,160 219,227 141,227 102,160 141,93 219,93"
+           fill="#161B1F" stroke="#2A3138" stroke-width="2"/>
+  <polygon points="226,160 203,200 157,200 134,160 157,120 203,120"
+           fill="url(#core)"/>
+
+  <!-- Wordmark -->
+  <text x="312" y="148" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="82" font-weight="700" fill="#FFFFFF">Atmos<tspan fill="#FF7A1A">Boost</tspan></text>
+
+  <text x="316" y="198" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="25" font-weight="600" letter-spacing="10" fill="#9AA4AE">SOFTWARE ENGINEERING</text>
+
+  <rect x="316" y="222" width="56" height="4" fill="#FF7A1A"/>
+
+  <text x="316" y="272" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="29" fill="#D7DDE3">One account. A connected ecosystem.</text>
+</svg>
