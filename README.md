@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="AtmosBoost" width="100%">
+<img src="https://atmosboost.com/assets/github-banner.png" alt="AtmosBoost" width="100%">
 
 **One account. A connected ecosystem of products and services.**
 
