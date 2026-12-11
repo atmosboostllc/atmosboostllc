@@ -1,6 +1,4 @@
-<img src="https://atmosboost.com/assets/logo-mark.png" width="92" alt="AtmosBoost">
-
-# AtmosBoost
+<img src="banner.svg" alt="AtmosBoost" width="100%">
 
 **One account. A connected ecosystem of products and services.**
 
@@ -9,20 +7,16 @@ focused products that share one account, one design language and one
 support team. It started with trucks — every product here grew out of
 real work in the industry, not out of a pitch deck.
 
-## Products
+## Our ecosystem
 
-- **Atmos Drive** — a personal cabinet for truck drivers. Loads, miles
-  and pay history that belong to the driver, not the carrier.
-- **StateDesk** — safety and compliance for trucking companies: driver
-  files, documents and deadlines, kept in order. *Early access.*
-- **Atmos Trader** — AI-assisted crypto trading with strict risk rules
-  and full control in the user's hands.
-- **Atmos Wallet** — a self-custody crypto wallet. In development: the
-  security program comes before any release.
-- **Atmos Search** — instant lookup for any US carrier: FMCSA
-  inspections, insurance, crashes and safety history. Free to use.
-- **Dog Health** — feeding, portions, health records and reminders
-  for dogs, in one app.
+|  |  |
+| --- | --- |
+| **StateDesk** — Safety & Compliance<br>Safety and compliance for trucking companies: driver files, documents and deadlines, kept in order. *Early access.* | **Atmos Drive** — Driver Operations<br>A personal cabinet for truck drivers. Loads, miles and pay history that belong to the driver, not the carrier. |
+| **Atmos Search** — Carrier Intelligence<br>Instant lookup for any US carrier: FMCSA inspections, insurance, crashes and safety history. Free to use. | **Atmos Trader** — Trading Automation<br>AI-assisted crypto trading with strict risk rules and full control in the user's hands. |
+| **Atmos Wallet** — Digital Assets<br>A self-custody crypto wallet. In development: the security program comes before any release. | **Dog Health** — Pet Care<br>Feeding, portions, health records and reminders for dogs, in one app. |
+
+**Atmos** — the built-in AI assistant of the ecosystem. It runs on our
+own hardware and is not sold as a separate product.
 
 ## How we work
 
