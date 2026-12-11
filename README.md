@@ -24,8 +24,6 @@ One platform, not a pile of separate apps. A single AtmosBoost account
 opens every product, and the products share context instead of just
 sharing a login. Everything is designed, built and run by our own team.
 
-**Stack:** Python · FastAPI · PostgreSQL · React / TypeScript · Docker · Linux
-
 ## Links
 
 - Website: [atmosboost.com](https://atmosboost.com)
